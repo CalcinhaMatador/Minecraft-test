@@ -1,0 +1,7 @@
+/workspace/mods/build/CMakeFiles/example_mod.dir
+/workspace/mods/build/CMakeFiles/edit_cache.dir
+/workspace/mods/build/CMakeFiles/rebuild_cache.dir
+/workspace/mods/build/CMakeFiles/list_install_components.dir
+/workspace/mods/build/CMakeFiles/install.dir
+/workspace/mods/build/CMakeFiles/install/local.dir
+/workspace/mods/build/CMakeFiles/install/strip.dir

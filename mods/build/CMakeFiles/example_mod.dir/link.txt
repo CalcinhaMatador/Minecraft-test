@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/example_mod.dir/link.d -shared -Wl,-soname,example_mod.so -o example_mod.so CMakeFiles/example_mod.dir/example_mod.cpp.o  /usr/lib/x86_64-linux-gnu/libglfw.so.3.4 /usr/lib/x86_64-linux-gnu/libGLEW.so

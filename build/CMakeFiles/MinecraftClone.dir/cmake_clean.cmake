@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/MinecraftClone.dir/link.d"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/Game.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/Game.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/ModAPI.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/ModAPI.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/ModManager.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Engine/ModManager.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Input/InputManager.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Input/InputManager.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Player/Inventory.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Player/Inventory.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Player/Player.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Player/Player.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Camera.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Camera.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Mesh.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Mesh.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Renderer.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Renderer.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Shader.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/Renderer/Shader.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/UI/UIManager.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/UI/UIManager.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/World/Chunk.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/World/Chunk.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/World/World.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/World/World.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/World/WorldGenerator.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/World/WorldGenerator.cpp.o.d"
+  "CMakeFiles/MinecraftClone.dir/src/main.cpp.o"
+  "CMakeFiles/MinecraftClone.dir/src/main.cpp.o.d"
+  "MinecraftClone"
+  "MinecraftClone.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/MinecraftClone.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
